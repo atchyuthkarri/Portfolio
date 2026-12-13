@@ -158,8 +158,8 @@ export const PROJECTS: IProject[] = [
             'Vercel',
             'Git',
         ],
-        thumbnail: '/projects/thumbnail/Kwality-Sweets.png',
-        longThumbnail: '/projects/long/Kwality-Sweets.png',
+        thumbnail: '/projects/thumbnail/sweets_delight.png',
+        longThumbnail: '/projects/thumbnail/sweets_delight.png',
         images: [
             '/projects/thumbnail/Kwality-Sweets.png',
             '/projects/long/Kwality-Sweets.png',
@@ -496,4 +496,9 @@ export const MY_EXPERIENCE = [
             'Reduced manual processing effort by 40% and increased pipeline throughput by 30%.',
         ],
     },
+    {
+        title: 'Frontend Developer',
+        company: 'SSIT',
+        duration: 'JUN 2025 - AUG 2025',
+    }
 ];
