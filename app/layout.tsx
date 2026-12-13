@@ -28,8 +28,9 @@ const robotoFlex = Roboto_Flex({
 });
 
 export const metadata = {
-    title: 'Portfolio - Atchyuth Karri',
-    description: 'Personal portfolio of Atchyuth Karri',
+    title: 'Atchyuth Karri | Applied AI Engineer & Full-Stack Developer',
+    description:
+        'Applied AI Engineer and Full-Stack Developer based in London, UK. Building LangChain NLP pipelines, AI-integrated products, and 20+ shipped commercial web applications.',
 };
 
 export default function RootLayout({

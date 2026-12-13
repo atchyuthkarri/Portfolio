@@ -19,31 +19,58 @@ export const SOCIAL_LINKS = [
     { name: 'x', url: 'https://x.com/AtchyuthKarri' },
 ];
 
-export const MY_STACK = {
-    frontend: [
+export interface StackItem {
+    name: string;
+    icon?: string;
+    categoryIcon?: 'ai' | 'code' | 'web' | 'devops' | 'tools';
+}
+
+export const MY_STACK: Record<string, StackItem[]> = {
+    'AI Engineering': [
+        { name: 'Python', categoryIcon: 'ai' },
+        { name: 'LangChain', categoryIcon: 'ai' },
+        { name: 'OpenAI API', categoryIcon: 'ai' },
+        { name: 'RAG Pipelines', categoryIcon: 'ai' },
+        { name: 'Hugging Face', categoryIcon: 'ai' },
+        { name: 'Pandas', categoryIcon: 'ai' },
+        { name: 'Prompt Eng.', categoryIcon: 'ai' },
+        { name: 'Data Extraction', categoryIcon: 'ai' },
+        { name: 'AI Agents', categoryIcon: 'ai' },
+    ],
+    Languages: [
+        { name: 'Python', categoryIcon: 'code' },
         { name: 'JavaScript', icon: '/logo/js.png' },
         { name: 'TypeScript', icon: '/logo/ts.png' },
-        { name: 'React', icon: '/logo/react.png' },
-        { name: 'Next.js', icon: '/logo/next.png' },
-        { name: 'Tailwind CSS', icon: '/logo/tailwind.png' },
-        { name: 'Framer Motion', icon: '/logo/framer-motion.png' },
-        { name: 'Bootstrap', icon: '/logo/bootstrap.svg' },
+        { name: 'SQL', categoryIcon: 'code' },
     ],
-    backend: [
+    'Web, APIs & Real-Time': [
+        { name: 'React.js', icon: '/logo/react.png' },
+        { name: 'Next.js', icon: '/logo/next.png' },
         { name: 'Node.js', icon: '/logo/node.png' },
         { name: 'Express.js', icon: '/logo/express.png' },
-    ],
-    database: [
-        { name: 'MySQL', icon: '/logo/mysql.svg' },
+        { name: 'REST APIs', icon: '/logo/postman.png' },
+        { name: 'WebSockets', categoryIcon: 'web' },
+        { name: 'Streaming', categoryIcon: 'web' },
         { name: 'PostgreSQL', icon: '/logo/postgreSQL.png' },
         { name: 'MongoDB', icon: '/logo/mongodb.svg' },
+        { name: 'Redis', categoryIcon: 'web' },
+        { name: 'Tailwind CSS', icon: '/logo/tailwind.png' },
     ],
-    tools: [
-        { name: 'Git', icon: '/logo/git.png' },
+    'DevOps & Infrastructure': [
         { name: 'Docker', icon: '/logo/docker.svg' },
-        { name: 'AWS', icon: '/logo/aws.png' },
-        { name: 'Postman', icon: '/logo/postman.png' },
+        { name: 'CI/CD', categoryIcon: 'devops' },
+        { name: 'Git', icon: '/logo/git.png' },
         { name: 'Vercel', icon: '/logo/vercel.svg' },
+        { name: 'Linux', categoryIcon: 'devops' },
+        { name: 'AWS', icon: '/logo/aws.png' },
+        { name: 'Jira', categoryIcon: 'devops' },
+        { name: 'Agile/Scrum', categoryIcon: 'devops' },
+        { name: 'Slack', categoryIcon: 'devops' },
+    ],
+    'AI Dev Tools': [
+        { name: 'Claude', categoryIcon: 'tools' },
+        { name: 'Antigravity', categoryIcon: 'tools' },
+        { name: 'Cursor', categoryIcon: 'tools' },
     ],
 };
 
@@ -440,18 +467,33 @@ export const PROJECTS: IProject[] = [
 
 export const MY_EXPERIENCE = [
     {
-        title: 'Full Stack Developer',
-        company: 'Have Life Technology Solutions',
+        title: 'Lead Full-Stack Developer',
+        company: 'AR Tech Studio',
+        duration: '2024 - Present',
+        highlights: [
+            'Owned the full technical relationship for 20+ client projects across India, Sweden, and the UK, from scoping and architecture to production handover.',
+            'Built and shipped an AI-powered recommendation chatbot for Saudagar Perfumers and three production products for INIAC (Sweden).',
+            'Architected DENY OS, a custom internal operating system for project management, billing, and profitability tracking.',
+        ],
+    },
+    {
+        title: 'Full-Stack Developer Intern',
+        company: 'Have Life Technologies',
         duration: 'JAN 2026 - Present',
+        highlights: [
+            'Built and shipped production features across React/Next.js, Node.js, REST APIs, PostgreSQL, and authentication flows.',
+            'Diagnosed and resolved database performance bottlenecks, cutting query latency by ~35% via query optimization, indexing, and data-access restructuring.',
+            'Contributed to architectural decisions on service boundaries, schema design, Docker, and CI/CD cloud deployments.',
+        ],
     },
     {
-        title: 'Project Intern',
-        company: 'Indian Institute of Technology Dhanbad (IIT ISM)',
+        title: 'Project Developer Intern',
+        company: 'IIT (ISM) Dhanbad',
         duration: 'AUG 2025 - JAN 2026',
+        highlights: [
+            'Built Python-based NLP and document-processing pipelines to extract structured intelligence from 1,000+ unstructured PDFs using PyPDF2, pdfplumber, Pandas, and LangChain.',
+            'Designed and tuned prompt engineering workflows and LangChain orchestration chains for automated data extraction at scale.',
+            'Reduced manual processing effort by 40% and increased pipeline throughput by 30%.',
+        ],
     },
-    {
-        title: 'Frontend Developer',
-        company: 'SSIT',
-        duration: 'JUN 2025 - AUG 2025',
-    }
 ];
