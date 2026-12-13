@@ -58,16 +58,26 @@ const Experiences = () => {
 
                 <div className="grid gap-14">
                     {MY_EXPERIENCE.map((item) => (
-                        <div key={item.title} className="experience-item">
+                        <div
+                            key={`${item.company}-${item.title}`}
+                            className="experience-item"
+                        >
                             <p className="text-xl text-muted-foreground">
                                 {item.company}
                             </p>
-                            <p className="text-5xl font-anton leading-none mt-3.5 mb-2.5">
+                            <p className="text-4xl md:text-5xl font-anton leading-none mt-3.5 mb-2.5">
                                 {item.title}
                             </p>
-                            <p className="text-lg text-muted-foreground">
+                            <p className="text-lg font-mono text-primary/90">
                                 {item.duration}
                             </p>
+                            {item.highlights && item.highlights.length > 0 && (
+                                <ul className="mt-4 space-y-2 max-w-3xl text-muted-foreground text-base leading-relaxed list-disc pl-5">
+                                    {item.highlights.map((point) => (
+                                        <li key={point}>{point}</li>
+                                    ))}
+                                </ul>
+                            )}
                         </div>
                     ))}
                 </div>

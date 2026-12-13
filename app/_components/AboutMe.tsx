@@ -55,9 +55,9 @@ const AboutMe = () => {
         <section className="pb-section" id="about-me">
             <div className="container" ref={container}>
                 <h2 className="text-4xl md:text-6xl font-thin mb-20 slide-up-and-fade">
-                    I believe in a user centered design approach, ensuring that
-                    every project I work on is tailored to meet the specific
-                    needs of its users.
+                    I bridge Applied AI and Full-Stack Engineering, turning
+                    complex requirements into production NLP pipelines,
+                    AI-integrated products, and scalable web applications.
                 </h2>
 
                 <p className="pb-3 border-b text-muted-foreground slide-up-and-fade">
@@ -69,22 +69,29 @@ const AboutMe = () => {
                         <p className="text-5xl slide-up-and-fade">
                             Hi, I&apos;m Atchyuth.
                         </p>
+                        <p className="mt-3 text-sm font-mono uppercase tracking-wider text-primary slide-up-and-fade">
+                            London, UK • MSc AI &amp; Robotics
+                        </p>
                     </div>
                     <div className="md:col-span-7">
-                        <div className="text-lg text-muted-foreground max-w-[450px]">
+                        <div className="text-lg text-muted-foreground max-w-[520px]">
                             <p className="slide-up-and-fade">
-                                I&apos;m a Full-Stack developer dedicated to
-                                turning ideas into creative solutions. I
-                                specialize in creating seamless and intuitive
-                                user experiences.
+                                I&apos;m an Applied AI Engineer and Full-Stack
+                                Developer based in London, UK, with an
+                                incoming MSc in Artificial Intelligence &amp;
+                                Robotics at the University of Hertfordshire. I
+                                specialize in owning the technical lifecycle
+                                end to end, from architecture and scoping to
+                                production handover.
                             </p>
-                            <p className="mt-3 slide-up-and-fade">
-                                My approach focuses on creating scalable,
-                                high-performing solutions tailored to both user
-                                needs and business objectives. By prioritizing
-                                performance, accessibility, and responsiveness,
-                                I strive to deliver experiences that not only
-                                engage users but also drive tangible results.
+                            <p className="mt-4 slide-up-and-fade">
+                                Across 20+ commercial launches for clients in
+                                India, Sweden, and the UK, as well as
+                                engineering roles at Have Life Technologies and
+                                IIT (ISM) Dhanbad, I&apos;ve built LangChain
+                                pipelines processing 1,000+ PDFs, AI-powered
+                                e-commerce chatbots, and high-throughput React,
+                                Next.js, Node.js, and PostgreSQL systems.
                             </p>
                         </div>
                     </div>

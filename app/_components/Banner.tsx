@@ -4,6 +4,7 @@ import Button from '@/components/Button';
 import { useGSAP } from '@gsap/react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/all';
+import { Download, FileText } from 'lucide-react';
 import React from 'react';
 
 gsap.registerPlugin(ScrollTrigger, useGSAP);
@@ -49,26 +50,48 @@ const Banner = () => {
                         <span className="font-medium text-foreground">
                             Atchyuth Karri
                         </span>
-                        . A creative FullStack Developer with 1+ years of
-                        experience in building high-performance, scalable, and
-                        responsive web solutions.
+                        , an Applied AI Engineer &amp; Full-Stack Developer
+                        building LangChain NLP pipelines, AI-integrated products,
+                        and 20+ shipped commercial applications across India,
+                        Sweden, and the UK.
                     </p>
-                    <Button
-                        as="link"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        href="https://www.linkedin.com/in/atchyuth-karri-4b437b271/"
-                        variant="primary"
-                        className="mt-9 banner-button slide-up-and-fade"
-                    >
-                        Hire Me
-                    </Button>
+                    <div className="mt-9 flex flex-wrap items-center gap-3.5 banner-button slide-up-and-fade">
+                        <Button
+                            as="link"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            href="https://www.linkedin.com/in/atchyuth-karri-4b437b271/"
+                            variant="primary"
+                        >
+                            Hire Me
+                        </Button>
+
+                        <a
+                            href="/AtchiyyaNaiduKarri_CV.pdf"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="group h-12 px-6 inline-flex items-center gap-2.5 text-lg uppercase font-anton tracking-widest border border-primary/50 bg-card/60 backdrop-blur-sm text-foreground hover:border-primary hover:text-primary transition-colors duration-300"
+                        >
+                            <FileText className="w-4 h-4 text-primary" />
+                            <span>View Resume</span>
+                        </a>
+
+                        <a
+                            href="/AtchiyyaNaiduKarri_CV.pdf"
+                            download="AtchiyyaNaiduKarri_CV.pdf"
+                            aria-label="Download Resume PDF"
+                            title="Download Resume PDF"
+                            className="h-12 w-12 inline-flex items-center justify-center border border-border/70 bg-card/40 text-muted-foreground hover:border-primary hover:text-primary transition-colors duration-300"
+                        >
+                            <Download className="w-4 h-4" />
+                        </a>
+                    </div>
                 </div>
 
                 <div className="md:absolute bottom-[10%] right-[4%] flex md:flex-col gap-4 md:gap-8 text-center md:text-right">
                     <div className="slide-up-and-fade">
                         <h5 className="text-3xl sm:text-4xl font-anton text-primary mb-1.5">
-                            1+
+                            2+
                         </h5>
                         <p className="text-muted-foreground">
                             Years of Experience
@@ -76,10 +99,10 @@ const Banner = () => {
                     </div>
                     <div className="slide-up-and-fade">
                         <h5 className="text-3xl sm:text-4xl font-anton text-primary mb-1.5">
-                            5+
+                            20+
                         </h5>
                         <p className="text-muted-foreground">
-                            Completed Projects
+                            Shipped Products
                         </p>
                     </div>
                     <div className="slide-up-and-fade">
